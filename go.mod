@@ -3,7 +3,7 @@ module github.com/elliotnorth/tarn
 go 1.27.0
 
 require (
-	codeberg.org/miekg/dns v0.6.151
+	codeberg.org/miekg/dns v0.6.153
 	github.com/aws/aws-sdk-go-v2 v1.48.1
 	github.com/go-acme/lego/v5 v5.8.0
 	golang.org/x/crypto v0.59.0

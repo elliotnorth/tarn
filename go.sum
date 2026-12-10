@@ -1,5 +1,5 @@
-codeberg.org/miekg/dns v0.6.151 h1:+Kn+7MvbvdkQbFhxLKyM0qCnFV3szCbsfCTIMNQkx+w=
-codeberg.org/miekg/dns v0.6.151/go.mod h1:GZQYwBsgLFxE+NImBtNZH/eph/CHD8oHuFVGOLHuaos=
+codeberg.org/miekg/dns v0.6.153 h1:CNL6Ib5UPHcRIhKXiTWXbN7q8W9FLtQRaabFDx8Pgg0=
+codeberg.org/miekg/dns v0.6.153/go.mod h1:GZQYwBsgLFxE+NImBtNZH/eph/CHD8oHuFVGOLHuaos=
 github.com/aws/aws-sdk-go-v2 v1.48.1 h1:j6ro6IvbxUe8BCulc/6uWMrhmx6+i5HNIc1GZEJRT9k=
 github.com/aws/aws-sdk-go-v2 v1.48.1/go.mod h1:HP8Jzg1FDurJomtx40YM0eiLoJrwjjZ9X+4BNpy4OXc=
 github.com/aws/smithy-go v1.28.10 h1:SfPnj8fGCVAI/P5YC4/1JjuMsucbPp2dROnSTYNo2PE=
